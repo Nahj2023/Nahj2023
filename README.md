@@ -1,102 +1,99 @@
-# 👋 Full-Stack Developer | TypeScript • Node.js • Next.js • Python
+# Juan Vallejos Horstmeier
 
-Building **scalable SaaS applications** and **enterprise systems** with modern technologies.
+**Full-Stack Developer & IT Solutions Architect** — Santiago, Chile
 
----
+Building production systems that solve real business problems: ITSM platforms, AI-powered surveillance, e-commerce, and SaaS tools.
 
-## 🚀 What I Do
-
-- **Backend:** Node.js, Express, FastAPI, Prisma ORM
-- **Frontend:** Next.js 14, React, TypeScript, Tailwind CSS
-- **Databases:** PostgreSQL, MySQL
-- **Cloud:** AWS (EC2, RDS), Nginx, PM2
-- **Auth:** JWT, NextAuth.js, bcryptjs
-
-I specialize in **full-stack development** with a focus on clean code, type safety, and production-ready systems.
+[![Website](https://img.shields.io/badge/jvhsoporte.cl-0A66C2?style=flat&logo=google-chrome&logoColor=white)](https://www.jvhsoporte.cl)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jvallejosh/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Nahj2023)
 
 ---
 
-## 📚 Featured Projects
+## Production Systems (Live)
 
-### 🔥 Production-Ready Stack
+### JVH ITSM — IT Service Management Platform
+> Full ITIL-based platform managing real IT operations for enterprise clients
 
-| Project | Stack | Link |
-|---------|-------|------|
-| **nextjs-saas-starter** | Next.js 14 • TypeScript • Tailwind • Prisma | [Repo](https://github.com/Nahj2023/nextjs-saas-starter) • [Demo](#) |
-| **rest-api-express** | Express • TypeScript • PostgreSQL • Swagger | [Repo](https://github.com/Nahj2023/rest-api-express) • [API](#) |
-| **github-activity-digest** | Python • GitHub API • Jinja2 | [Repo](https://github.com/Nahj2023/github-activity-digest) |
+- **Stack:** Node.js · Express · MySQL (RDS) · JWT · Gemini AI · AWS EC2
+- **Scope:** 20+ modules — Incidents, Problems, Changes, SLA/SLM, CSAT surveys, Knowledge Base, ERP (10 modules), Reporting
+- **Apps:** 5 specialized interfaces — Dashboard, Field Service (PWA), Field Service Management, Unit Lead (executive), Client Portal
+- **Features:** RBAC with app-level access control, AI chatbot (Gemini 2.5 Flash), in-app notifications, email templates (SES), audit logging, Transbank payments integration
+- **Live:** [itsm.jvhsoporte.cl](https://itsm.jvhsoporte.cl)
 
----
+### DeepCamera JVH — AI Video Surveillance System
+> Edge AI surveillance with remote dashboard for multi-tenant monitoring
 
-## 💡 Core Competencies
+- **Stack:** Node.js · Express · sql.js · MQTT · YOLOv8 · Python (edge agent)
+- **Architecture:** Edge computing (local AI inference) + Cloud dashboard (remote monitoring)
+- **Features:** Real-time object detection, multi-camera support, alert system, customer management
+- **Dashboard:** [jvhsoporte.cl/deepcamera](https://jvhsoporte.cl/deepcamera/login.html)
+- **Repo:** [`deepcamera-jvh`](https://github.com/Nahj2023/deepcamera-jvh)
 
-### Backend Development
-- RESTful APIs with Express, Prisma, JWT authentication
-- Database design & optimization (PostgreSQL, MySQL)
-- Error handling, rate limiting, middleware patterns
-- Swagger/OpenAPI documentation
+### RemoteCheck — Remote Work Certification Platform
+> Skill assessment and certification platform for remote workers in Chile
 
-### Frontend Development
-- Modern React apps with Next.js 14 App Router
-- TypeScript strict mode for type safety
-- Responsive design with Tailwind CSS
-- State management & authentication flows
+- **Stack:** Node.js · Express · MySQL · PDFKit · Transbank · AWS SES
+- **Flow:** Registration → Payment (Transbank) → Timed assessment (35 questions) → Auto-grading → PDF certificate → Public verification
+- **Features:** Proctored tests, certificate directory, email delivery, retry system
+- **Live:** [jvhsoporte.cl/remotecheck](https://www.jvhsoporte.cl/remotecheck.html)
 
-### DevOps & Cloud
-- AWS deployment (EC2, RDS, S3)
-- SSL/TLS certificates, Nginx configuration
-- PM2 process management
-- CI/CD basics with GitHub Actions
+### JVH Soporte — Corporate Website & E-commerce
+> Company website with integrated store, payment processing, and admin panel
 
-### Best Practices
-- Clean, maintainable code
-- Comprehensive README documentation
-- Production-grade error handling
-- Security-first approach (no hardcoded secrets)
+- **Stack:** Vanilla HTML/CSS/JS · AWS Lambda · API Gateway · DynamoDB · Transbank · SES
+- **Features:** Product catalog, shopping cart, Transbank checkout, discount codes, admin panel (CRUD), customer management, help center
+- **Live:** [jvhsoporte.cl](https://www.jvhsoporte.cl)
 
 ---
 
-## 📊 GitHub Stats
+## Tech Stack
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nahj2023&theme=dark&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nahj2023&theme=dark&layout=compact)
-
----
-
-## 🎯 Currently Working On
-
-- **SaaS platforms** with authentication & dashboards
-- **Enterprise REST APIs** with comprehensive docs
-- **Scalable database architectures**
-- **Cloud deployment optimization**
+```
+Backend       Node.js · Express · FastAPI · Python
+Frontend      Next.js 14 · React · TypeScript · Tailwind CSS · Vanilla JS
+Databases     MySQL (RDS) · PostgreSQL · sql.js · DynamoDB
+Cloud         AWS (EC2, RDS, Lambda, S3, SES, API Gateway) · cPanel
+Auth          JWT · bcrypt · RBAC · 2FA · Transbank integration
+AI/ML         YOLOv8 · Gemini 2.5 Flash · MQTT · OpenCV
+DevOps        PM2 · Nginx · Passenger · GitHub · Docker
+Tools         Swagger · PDFKit · Chart.js · Jinja2 · Socket.io
+```
 
 ---
 
-## 🔗 Connect With Me
+## Open Source & Portfolio
 
-- **Website:** [jvhsoporte.cl](https://jvhsoporte.cl)
-- **LinkedIn:** [Juan Vallejos](https://linkedin.com/in/nahj2023)
-- **Email:** dev@jvhsoporte.cl
-- **GitHub:** [@Nahj2023](https://github.com/Nahj2023)
-
----
-
-## 💬 Open To
-
-- Remote work opportunities
-- Full-time positions
-- Contract/freelance projects
-- Collaboration on open source
+| Project | Description | Stack |
+|---------|-------------|-------|
+| [`deepcamera-jvh`](https://github.com/Nahj2023/deepcamera-jvh) | AI surveillance system with edge computing | Node.js · sql.js · MQTT |
+| [`rest-api-express`](https://github.com/Nahj2023/rest-api-express) | Production REST API with auth, pagination & Swagger | Express · TypeScript · PostgreSQL |
+| [`nextjs-saas-starter`](https://github.com/Nahj2023/nextjs-saas-starter) | SaaS boilerplate with auth, dashboard & Prisma | Next.js 14 · Tailwind · Prisma |
+| [`github-activity-digest`](https://github.com/Nahj2023/github-activity-digest) | Automated GitHub activity reports via email | Python · GitHub API · Chart.js |
 
 ---
 
-## 📝 Let's Build Something Great Together
+## GitHub Stats
 
-I'm passionate about creating **clean, scalable code** that solves real problems.
-
-If you're looking for a **full-stack developer** who values **type safety**, **documentation**, and **best practices**, let's talk! 🚀
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Nahj2023&theme=github_dark&show_icons=true&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nahj2023&theme=github_dark&layout=compact&hide_border=true" alt="Top Languages" />
+</p>
 
 ---
 
-*Last updated: March 2026*
+## Currently Building
+
+- **DeepCamera Edge Agent** — Python + YOLOv8 + CUDA on local GPU for real-time inference
+- **SaaS Analytics Platform** — FastAPI + Groq + LlamaIndex for email intelligence
+- **ITSM Commercialization** — Preparing the platform for external client licensing
+
+---
+
+## Let's Connect
+
+I build **production-grade systems** — not just demos. Every project listed above is live, serving real users, and processing real transactions.
+
+**Open to:** Freelance projects · SaaS partnerships · IT consulting · Remote positions
+
+📧 contacto@jvhsoporte.cl · 🌐 [jvhsoporte.cl](https://www.jvhsoporte.cl)
